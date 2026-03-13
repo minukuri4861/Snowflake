@@ -1,0 +1,13 @@
+dbt_project:
+  outputs:
+    dev:
+      account: yxeasvn-lc91957
+      database: SNOWFLAKE_LEARNING_DB
+      password: Hopingfor@2025
+      role: ACCOUNTADMIN
+      schema: PUBLIC
+      threads: 10
+      type: snowflake
+      user: minukuri486
+      warehouse: PC_DBT_WH
+  target: dev
